@@ -1,0 +1,7 @@
+__MACOSX/
+.DS_Store
+*.class
+*.exe
+*.dll
+.idea/
+.vscode/
