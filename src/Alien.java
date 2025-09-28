@@ -5,6 +5,8 @@ import java.awt.Graphics;
 import java.awt.Image;
 import javax.imageio.ImageIO;
 
+//Prueba de cambio
+//Prueba para segundo cambio sin commit
 public class Alien extends SpaceCharacter
 {
      boolean isVis;
